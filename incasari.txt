@@ -1,0 +1,2 @@
+Inception|29.75|student
+Oppenheimer|88|adult

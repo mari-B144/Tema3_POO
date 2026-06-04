@@ -1,0 +1,33 @@
+# date.txt - Cinematograf Tema 3
+
+[SALI]
+1|Sala Albastra|30|2D
+2|Sala Rosie|40|3D
+3|Sala IMAX|50|IMAX
+4|Sala Mica|20|2D
+
+[PROIECTII]
+standard|Inception|1|25/03/2025 20:00|35.0
+standard|The Dark Knight|2|25/03/2025 18:00|40.0
+imax|Oppenheimer|3|26/03/2025 19:30|55.0|1.6
+speciala|Dune|2|26/03/2025 21:00|60.0|premiera
+standard|Interstellar|1|27/03/2025 20:00|35.0
+vip|Gladiator II|4|29/03/2025 21:00|45.0|35.0
+
+[BILETE]
+0|0|adult
+0|1|copil
+0|2|senior
+0|3|student
+1|0|adult
+1|1|adult
+1|2|copil
+2|0|adult
+2|1|student
+2|2|senior
+3|0|adult
+3|1|adult
+4|5|adult
+4|6|senior
+5|0|adult
+5|1|student
